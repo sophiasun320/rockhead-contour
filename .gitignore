@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+runtime/
+vendor/
+
+# Outputs & local engineering data
+outputs/
+*.grd
+*.dxf
+*.srf
+*.lvl
+*.xlsx
+*.xlsm
+*.xls
+last_error.log
+
+# Keep only synthetic demo dataset in examples/
+examples/*.csv
+!examples/synthetic_boreholes.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
